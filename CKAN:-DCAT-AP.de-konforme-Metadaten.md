@@ -17,7 +17,7 @@ Die Erweiterung ckanext-dcat wurde gemäß folgender Anleitung installiert: http
 
 Das DCAT-AP-Feld *dct:language* wird einem benutzerdefinierten CKAN-Feld mit dem Schlüssel "language" gefüllt.
 
-Gültige Werte sind Sprachkürzel gemäß RFC 4646 (https://tools.ietf.org/html/rfc4646). Beispiel: "de" für Deutsch, "fr" für Französisch, etc.
+Gültige Werte sind Sprachkürzel gemäß [RFC 4646](https://tools.ietf.org/html/rfc4646) ("de" für Deutsch, "fr" für Französisch, etc.).
 
 
 ## dct:source
