@@ -1,5 +1,7 @@
 # dcat:theme
 
+Themenbereich|URL
+---|---
 Landwirtschaft, Fischerei, Forstwirtschaft und Nahrungsmittel |http://publications.europa.eu/resource/authority/data-theme/AGRI
 
 Wirtschaft und Finanzen|http://publications.europa.eu/resource/authority/data-theme/ECON
