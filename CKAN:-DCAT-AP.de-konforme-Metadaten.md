@@ -16,7 +16,7 @@ Die Erweiterung ckanext-dcat wurde gemäß folgender Anleitung installiert: http
 
 Das DCAT-AP-Feld *dcat:source* wird aus dem CKAN-Feld *extra:source* gefüllt. Es muss als benutzerdefiniertes Feld mit dem Schlüssel 'source' (in der GUI ohne das Präfix 'extra' angeben) eingetragen werden.
 
-Gültige Werte sind beliebige *URLs*.
+Gültige Werte sind beliebige URLs.
 
 
 ## dcat:theme
