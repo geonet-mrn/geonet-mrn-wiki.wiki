@@ -5,6 +5,7 @@ Dieser Artikel basiert auf Informationen aus u.a. folgenden Quellen:
 - https://github.com/ckan/ckanext-dcat
 - https://github.com/ckan/ckanext-dcat#rdf-dcat-to-ckan-dataset-mapping
 - https://www.dcat-ap.de/def/dcatde/1_0/implRules.pdf
+- https://www.w3.org/2016/11/sdsvoc/SDSVoc16_paper_16
 
 Der Artikel beschreibt, wie die CKAN-Erweiterung **ckatext-dcat** in ihrer Standardkonfiguration das Metadatenmodell von CKAN auf DCAT-AP abbildet (Fachbegriff: "Mapping" von Datenmodell A auf Datenmodell B). 
 
