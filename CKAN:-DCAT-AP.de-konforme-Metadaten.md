@@ -10,7 +10,7 @@ Der Artikel beschreibt, wie die CKAN-Erweiterung **ckatext-dcat** in ihrer Stand
 
 Die DCAT-AP-Erweiterung **ckanext-dcat** basiert sehr stark auf benutzerdefinierten CKAN-Feldern. Schwerpunkt dieses Artikels ist, zu beschreiben, welche benutzerdefinierten Felder in CKAN angelegt werden müssen, um eine größtmögliche Vollständigkeit der DCAT-AP-Repräsentation eines Datensatzes zu erreichen.
 
-**ACHTUNG:*** Dieser Artikel ist **unvollständig**. Eine vollständige Beschreibung des in **ckanext-dcat** Standard-Mappings von CKAN auf DCAT-AP finden Sie [hier](https://github.com/ckan/ckanext-dcat#rdf-dcat-to-ckan-dataset-mapping) (englisch).
+**ACHTUNG:*** Dieser Artikel ist **unvollständig**. Eine vollständige Beschreibung des in **ckanext-dcat** Standard-Mappings von CKAN auf DCAT-AP finden Sie [hier (englisch)](https://github.com/ckan/ckanext-dcat#rdf-dcat-to-ckan-dataset-mapping).
 
 # Mapping von CKAN zu DCAT-AP.de 
 
