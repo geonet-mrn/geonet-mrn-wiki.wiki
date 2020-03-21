@@ -6,6 +6,12 @@ Dieser Artikel basiert auf Informationen aus u.a. folgenden Quellen:
 - https://github.com/ckan/ckanext-dcat#rdf-dcat-to-ckan-dataset-mapping
 - https://www.dcat-ap.de/def/dcatde/1_0/implRules.pdf
 
+Der Artikel beschreibt, wie die CKAN-Erweiterung **ckatext-dcat** in ihrer Standardkonfiguration das Metadatenmodell von CKAN auf DCAT-AP abbildet (Fachbegriff: "Mapping" von Datenmodell A auf Datenmodell B). 
+
+Die DCAT-AP-Erweiterung **ckanext-dcat** basiert sehr stark auf benutzerdefinierten CKAN-Feldern. Schwerpunkt dieses Artikels ist, zu beschreiben, welche benutzerdefinierten Felder in CKAN angelegt werden müssen, um eine größtmögliche Vollständigkeit der DCAT-AP-Repräsentation eines Datensatzes zu erreichen.
+
+**ACHTUNG:*** Dieser Artikel ist **unvollständig**. Eine vollständige Beschreibung des in **ckanext-dcat** Standard-Mappings von CKAN auf DCAT-AP finden Sie [hier](https://github.com/ckan/ckanext-dcat#rdf-dcat-to-ckan-dataset-mapping) (englisch).
+
 # Mapping von CKAN zu DCAT-AP.de 
 
 Die folgenden Informationen beziehen sich auf eine Standard-Installation des CKAN-Grundsystems (getestet mit CKAN Version 2.8.3) und der Erweiterung *ckanext-dcat* __ohne spezielle weitere Anpassungen__.
