@@ -12,18 +12,27 @@ Die folgenden Informationen beziehen sich auf eine Standard-Installation des CKA
 
 Die Erweiterung ckanext-dcat wurde gemäß folgender Anleitung installiert: https://github.com/ckan/ckanext-dcat#installation
 
+
+## dct:language
+
+Das DCAT-AP-Feld *dct:language* wird einem benutzerdefinierten CKAN-Feld mit dem Schlüssel "language" gefüllt.
+
+Gültige Werte sind Sprachkürzel gemäß RFC 4646 (https://tools.ietf.org/html/rfc4646). Beispiel: "de" für Deutsch, "fr" für Französisch, etc.
+
+
 ## dct:source
 
-Das DCAT-AP-Feld *dcat:source* wird aus dem CKAN-Feld *extra:source* gefüllt. Es muss als benutzerdefiniertes Feld mit dem Schlüssel 'source' (in der GUI ohne das Präfix 'extra' angeben) eingetragen werden.
+Das DCAT-AP-Feld *dcat:source* wird einem benutzerdefinierten CKAN-Feld mit dem Schlüssel "source" gefüllt.
 
 Gültige Werte sind beliebige URLs.
 
-**ACHTUNG**: Das CKAN-Standard-GUI-Feld "Quelle" (dataset:url) wird von der Erweiterung ckanext-dcat in der Standardkonfiguration **ignoriert**!
+**ACHTUNG**: Das CKAN-Standard-GUI-Feld "Quelle" (Datenmodellschlüssel "dataset:url") wird von der Erweiterung ckanext-dcat in der Standardkonfiguration **ignoriert**!
 
 
 ## dcat:theme
 
-Das DCAT-AP-Feld *dcat:theme* wird aus dem CKAN-Feld *extra:theme* gefüllt. Es muss als benutzerdefiniertes Feld mit dem Schlüssel 'theme' (in der GUI ohne das Präfix 'extra' angeben) eingetragen werden.
+Das DCAT-AP-Feld *dcat:theme* wird einem benutzerdefinierten CKAN-Feld mit dem Schlüssel "theme" gefüllt.
+
 
 Der Wert muss eine URL sein. Folgende Angaben sind erlaubt:
 
