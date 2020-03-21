@@ -1,9 +1,14 @@
-# dcat:theme
+# Allgemeines
 
 Dieser Artikel basiert auf Informationen aus u.a. folgenden Quellen:
 
 - https://github.com/ckan/ckanext-dcat#rdf-dcat-to-ckan-dataset-mapping
 - https://www.dcat-ap.de/def/dcatde/1_0/implRules.pdf
+
+# Mapping von CKAN zu DCAT-AP.de 
+
+## dcat:theme
+
 
 Das DCAT-AP-Feld *dcat:theme* wird aus dem CKAN-Feld *extra:theme* gefüllt. Dabei handelt es sich um ein benutzerdefiniertes Feld mit dem Schlüssel 'theme' (in der GUI ohne das Präfix 'extra' angeben).
 
