@@ -1,5 +1,9 @@
 # dcat:theme
 
+Das DCAT-AP-Feld *dcat:theme* wird aus dem CKAN-Feld *extra:theme* gefüllt. Dabei handelt es sich um ein benutzerdefiniertes Feld mit dem Schlüssel 'theme' (in der GUI ohne das Präfix 'extra' angeben).
+
+Der Wert muss eine URL sein. Folgende Angaben sind erlaubt:
+
 | Themenbereich | URL |
 | --- | --- |
 | Landwirtschaft, Fischerei, Forstwirtschaft und Nahrungsmittel | http://publications.europa.eu/resource/authority/data-theme/AGRI |
