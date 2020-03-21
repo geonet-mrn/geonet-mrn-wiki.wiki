@@ -18,6 +18,8 @@ Das DCAT-AP-Feld *dcat:source* wird aus dem CKAN-Feld *extra:source* gefüllt. E
 
 Gültige Werte sind beliebige URLs.
 
+**ACHTUNG**: Das CKAN-Standard-GUI-Feld "Quelle" (dataset:url) wird von der Erweiterung ckanext-dcat in der Standardkonfiguration **ignoriert**!
+
 
 ## dcat:theme
 
