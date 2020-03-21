@@ -2,15 +2,26 @@
 
 Dieser Artikel basiert auf Informationen aus u.a. folgenden Quellen:
 
+- https://github.com/ckan/ckanext-dcat
 - https://github.com/ckan/ckanext-dcat#rdf-dcat-to-ckan-dataset-mapping
 - https://www.dcat-ap.de/def/dcatde/1_0/implRules.pdf
 
 # Mapping von CKAN zu DCAT-AP.de 
 
+Die folgenden Informationen beziehen sich auf eine Standard-Installation des CKAN-Grundsystems (getestet mit CKAN Version 2.8.3) und der Erweiterung *ckanext-dcat* __ohne spezielle weitere Anpassungen__.
+
+Die Erweiterung ckanext-dcat wurde gemäß folgender Anleitung installiert: https://github.com/ckan/ckanext-dcat#installation
+
+## dct:source
+
+Das DCAT-AP-Feld *dcat:source* wird aus dem CKAN-Feld *extra:source* gefüllt. Es muss als benutzerdefiniertes Feld mit dem Schlüssel 'source' (in der GUI ohne das Präfix 'extra' angeben) eingetragen werden.
+
+Gültige Werte sind beliebige *URLs*.
+
+
 ## dcat:theme
 
-
-Das DCAT-AP-Feld *dcat:theme* wird aus dem CKAN-Feld *extra:theme* gefüllt. Dabei handelt es sich um ein benutzerdefiniertes Feld mit dem Schlüssel 'theme' (in der GUI ohne das Präfix 'extra' angeben).
+Das DCAT-AP-Feld *dcat:theme* wird aus dem CKAN-Feld *extra:theme* gefüllt. Es muss als benutzerdefiniertes Feld mit dem Schlüssel 'theme' (in der GUI ohne das Präfix 'extra' angeben) eingetragen werden.
 
 Der Wert muss eine URL sein. Folgende Angaben sind erlaubt:
 
