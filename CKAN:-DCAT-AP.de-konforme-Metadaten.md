@@ -1,29 +1,29 @@
 # dcat:theme
 
-Themenbereich|URL
----|---
-Landwirtschaft, Fischerei, Forstwirtschaft und Nahrungsmittel |http://publications.europa.eu/resource/authority/data-theme/AGRI
+| Themenbereich | URL |
+| --- | --- |
+| Landwirtschaft, Fischerei, Forstwirtschaft und Nahrungsmittel | http://publications.europa.eu/resource/authority/data-theme/AGRI |
 
-Wirtschaft und Finanzen|http://publications.europa.eu/resource/authority/data-theme/ECON
+| Wirtschaft und Finanzen | http://publications.europa.eu/resource/authority/data-theme/ECON |
 
-Bildung, Kultur und Sport|http://publications.europa.eu/resource/authority/data-theme/EDUC
+| Bildung, Kultur und Sport | http://publications.europa.eu/resource/authority/data-theme/EDUC |
 
-Energie|http://publications.europa.eu/resource/authority/data-theme/ENER
+| Energie | http://publications.europa.eu/resource/authority/data-theme/ENER |
 
-Umwelt|http://publications.europa.eu/resource/authority/data-theme/ENVI
+| Umwelt | http://publications.europa.eu/resource/authority/data-theme/ENVI |
 
-Gesundheit|http://publications.europa.eu/resource/authority/data-theme/HEAL
+| Gesundheit | http://publications.europa.eu/resource/authority/data-theme/HEAL |
 
-Internationale Themen|http://publications.europa.eu/resource/authority/data-theme/INTR
+| Internationale Themen | http://publications.europa.eu/resource/authority/data-theme/INTR |
 
-Justiz, Rechtssystem und öffentliche Sicherheit|http://publications.europa.eu/resource/authority/data-theme/JUST
+| Justiz, Rechtssystem und öffentliche Sicherheit | http://publications.europa.eu/resource/authority/data-theme/JUST |
 
-Bevölkerung und Gesellschaft|http://publications.europa.eu/resource/authority/data-theme/SOCI
+| Bevölkerung und Gesellschaft | http://publications.europa.eu/resource/authority/data-theme/SOCI |
 
-Regierung und öffentlicher Sektor|http://publications.europa.eu/resource/authority/data-theme/GOVE
+| Regierung und öffentlicher Sektor | http://publications.europa.eu/resource/authority/data-theme/GOVE |
 
-Regionen und Städte|http://publications.europa.eu/resource/authority/data-theme/REGI
+| Regionen und Städte | http://publications.europa.eu/resource/authority/data-theme/REGI |
 
-Wissenschaft und Technologie|http://publications.europa.eu/resource/authority/data-theme/TECH
+| Wissenschaft und Technologie | http://publications.europa.eu/resource/authority/data-theme/TECH |
 
-Verkehr|http://publications.europa.eu/resource/authority/data-theme/TRAN
+| Verkehr | http://publications.europa.eu/resource/authority/data-theme/TRAN |
