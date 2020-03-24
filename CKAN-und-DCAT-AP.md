@@ -19,22 +19,27 @@ Die folgenden Informationen beziehen sich auf eine Standard-Installation des CKA
 
 Die Erweiterung ckanext-dcat wurde gemäß folgender Anleitung installiert: https://github.com/ckan/ckanext-dcat#installation
 
+## dct:accrualPeriodicity (Aktualisierungshäufigkeit)
 
-## dct:language
+Das DCAT-AP-Feld *dct:accrualPeriodicity* wird einem benutzerdefinierten CKAN-Feld mit dem Schlüssel "frequency" gefüllt.
+
+Gültige Werte sind vom Typ *dct:Frequency* (TODO: Wie sieht dieser aus?)
+
+## dct:language (Sprache)
 
 Das DCAT-AP-Feld *dct:language* wird einem benutzerdefinierten CKAN-Feld mit dem Schlüssel "language" gefüllt.
 
 Gültige Werte sind Sprachkürzel gemäß [RFC 4646](https://tools.ietf.org/html/rfc4646) ("de" für Deutsch, "fr" für Französisch, etc.).
 
 
-## dct:modified
+## dct:modified (Datum der letzten Änderung)
 
 Das DCAT-AP-Feld *dct:modified* wird einem benutzerdefinierten CKAN-Feld mit dem Schlüssel "modified" gefüllt.
 
 Gültige Werte sind Datumsangaben im Format "yyyy-mm-dd".
 
 
-## dct:source
+## dct:source (Quelle)
 
 Das DCAT-AP-Feld *dcat:source* wird einem benutzerdefinierten CKAN-Feld mit dem Schlüssel "source" gefüllt.
 
@@ -43,7 +48,7 @@ Gültige Werte sind beliebige URLs.
 **ACHTUNG**: Das CKAN-Standard-GUI-Feld "Quelle" (Datenmodellschlüssel "dataset:url") wird von der Erweiterung ckanext-dcat in der Standardkonfiguration **ignoriert**!
 
 
-## dcat:theme
+## dcat:theme (Themenbereich)
 
 Das DCAT-AP-Feld *dcat:theme* wird einem benutzerdefinierten CKAN-Feld mit dem Schlüssel "theme" gefüllt.
 
