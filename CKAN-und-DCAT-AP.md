@@ -27,6 +27,13 @@ Das DCAT-AP-Feld *dct:language* wird einem benutzerdefinierten CKAN-Feld mit dem
 Gültige Werte sind Sprachkürzel gemäß [RFC 4646](https://tools.ietf.org/html/rfc4646) ("de" für Deutsch, "fr" für Französisch, etc.).
 
 
+## dct:modified
+
+Das DCAT-AP-Feld *dct:modified* wird einem benutzerdefinierten CKAN-Feld mit dem Schlüssel "modified" gefüllt.
+
+Gültige Werte sind Datumsangaben im Format "yyyy-mm-dd".
+
+
 ## dct:source
 
 Das DCAT-AP-Feld *dcat:source* wird einem benutzerdefinierten CKAN-Feld mit dem Schlüssel "source" gefüllt.
