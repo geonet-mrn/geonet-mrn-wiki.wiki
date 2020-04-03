@@ -1,4 +1,4 @@
-# Allgemeines
+#Allgemeines
 
 Dieser Artikel basiert auf Informationen aus u.a. folgenden Quellen:
 
