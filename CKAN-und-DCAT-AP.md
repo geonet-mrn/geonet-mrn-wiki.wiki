@@ -29,6 +29,31 @@ Gültige Werte sind vom Typ *dct:Frequency*. Dieser ist hier definiert:
 
 TODO: Tabelle aus Spezifikation übernehmen
 
+| Aktualisierungsintervall | Schlüssel |
+| --- | --- |
+| 1x pro Jahr | ANNUAL |
+| 2x pro Jahr | ANNUAL_2 |
+| 3x pro Jahr | ANNUAL_3 |
+| Alle 2 Jahre | BIENNIAL |
+| Alle 2 Monate | BIMONTHLY |
+| Alle 2 Wochen | BIWEEKLY |
+| Kontinuierlich | CONT |
+| 1x pro Tag | DAILY |
+| 2x pro Tag | DAILY_2 |
+| Unregelmäßig | IRREG |
+| 1x pro Monat | MONTHLY |
+| 2x pro Monat | MONTHLY_2 |
+| 3x pro Monat | MONTHLY_3 |
+| Niemals | NEVER |
+| Vorläufige Daten | OP_DATPRO |
+
+TODO: Complete
+
+
+
+
+
+
 
 ## dct:language (Sprache)
 
