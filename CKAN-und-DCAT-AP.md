@@ -23,7 +23,12 @@ Die Erweiterung ckanext-dcat wurde gemäß folgender Anleitung installiert: http
 
 Das DCAT-AP-Feld *dct:accrualPeriodicity* wird einem benutzerdefinierten CKAN-Feld mit dem Schlüssel "frequency" gefüllt.
 
-Gültige Werte sind vom Typ *dct:Frequency* (TODO: Wie sieht dieser aus?)
+Gültige Werte sind vom Typ *dct:Frequency*. Dieser ist hier definiert: 
+
+[http://publications.europa.eu/resource/authority/frequency](http://publications.europa.eu/resource/authority/frequency)
+
+TODO: Tabelle aus Spezifikation übernehmen
+
 
 ## dct:language (Sprache)
 
