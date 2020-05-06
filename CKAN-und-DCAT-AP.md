@@ -46,6 +46,21 @@ TODO: Tabelle aus Spezifikation übernehmen
 | 3x pro Monat | MONTHLY_3 |
 | Niemals | NEVER |
 | Vorläufige Daten | OP_DATPRO |
+| Vierteljährlich | OP_QUARTERLY |
+| Alle 3 Jahre | TRIENNIAL |
+| Unbekannt | UNKNOWN |
+| Ständige Aktualisierung | UPDATE_CONT |
+| 2x pro Woche | WEEKLY_2 |
+| 3x pro Woche | WEEKLY_3 |
+| Alle 5 Jahre | QUINQUENNIAL |
+| Alle 10 Jahre | DECENNIAL |
+| Stündlich | HOURLY |
+| Alle 4 Jahre | QUADRENNIAL |
+| 2x pro Stunde | BIHOURLY |
+| 3x pro Stunde | TRIHOURLY |
+| Alle 20 Jahre | BIDECENNIAL |
+| Alle 30 Jhare | TRIDECENNIAL |
+
 
 TODO: Complete
 
