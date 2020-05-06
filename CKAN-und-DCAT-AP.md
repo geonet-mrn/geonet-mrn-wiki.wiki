@@ -31,41 +31,36 @@ TODO: Tabelle aus Spezifikation übernehmen
 
 | Aktualisierungsintervall | Schlüssel |
 | --- | --- |
-| 1x pro Jahr | ANNUAL |
-| 2x pro Jahr | ANNUAL_2 |
-| 3x pro Jahr | ANNUAL_3 |
-| Alle 2 Jahre | BIENNIAL |
-| Alle 2 Monate | BIMONTHLY |
-| Alle 2 Wochen | BIWEEKLY |
-| Kontinuierlich | CONT |
-| 1x pro Tag | DAILY |
+| 3x pro Stunde | TRIHOURLY |
+| 2x pro Stunde | BIHOURLY |
+| 1x pro Stunde | HOURLY |
 | 2x pro Tag | DAILY_2 |
-| Unregelmäßig | IRREG |
-| 1x pro Monat | MONTHLY |
-| 2x pro Monat | MONTHLY_2 |
-| 3x pro Monat | MONTHLY_3 |
-| Niemals | NEVER |
-| Vorläufige Daten | OP_DATPRO |
-| Vierteljährlich | OP_QUARTERLY |
-| Alle 3 Jahre | TRIENNIAL |
-| Unbekannt | UNKNOWN |
-| Ständige Aktualisierung | UPDATE_CONT |
-| 2x pro Woche | WEEKLY_2 |
+| 1x pro Tag | DAILY |
 | 3x pro Woche | WEEKLY_3 |
+| 2x pro Woche | WEEKLY_2 |
+| 1x pro Woche | WEEKLY |
+| Alle 2 Wochen | BIWEEKLY |
+| 3x pro Monat | MONTHLY_3 |
+| 2x pro Monat | MONTHLY_2 |
+| 1x pro Monat | MONTHLY |
+| Alle 2 Monate | BIMONTHLY |
+| 4x pro Jahr | OP_QUARTERLY |
+| 3x pro Jahr | ANNUAL_3 |
+| 2x pro Jahr | ANNUAL_2 |
+| 1x pro Jahr | ANNUAL |
+| Alle 2 Jahre | BIENNIAL |
+| Alle 3 Jahre | TRIENNIAL |
+| Alle 4 Jahre | QUADRENNIAL |
 | Alle 5 Jahre | QUINQUENNIAL |
 | Alle 10 Jahre | DECENNIAL |
-| Stündlich | HOURLY |
-| Alle 4 Jahre | QUADRENNIAL |
-| 2x pro Stunde | BIHOURLY |
-| 3x pro Stunde | TRIHOURLY |
 | Alle 20 Jahre | BIDECENNIAL |
 | Alle 30 Jhare | TRIDECENNIAL |
-
-
-TODO: Complete
-
-
-
+| Kontinuierlich | CONT |
+| Ständige Aktualisierung | UPDATE_CONT |
+| Unregelmäßig | IRREG |
+| Niemals | NEVER |
+| Vorläufige Daten | OP_DATPRO |
+| Unbekannt | UNKNOWN |
 
 
 
