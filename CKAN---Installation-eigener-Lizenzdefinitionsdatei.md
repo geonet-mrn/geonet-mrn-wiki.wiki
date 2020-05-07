@@ -1,0 +1,1 @@
+Die von CKAN standardmäßig mitgelieferte Auswahl von Lizenzen kann leicht durch eigene Lizenzdefinitionen ersetzt werden.
