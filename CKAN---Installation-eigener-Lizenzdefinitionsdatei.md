@@ -10,8 +10,12 @@ Eine solche Datei definiert die Lizenzen, die für die Metadatenangaben eines Da
 
 2. Nun muss die URL zu der hinterlegten Lizenzendatei in CKAN konfiguriert werden. Dies erfolgt über den Eintrag "licenses_group_url" der CKAN-Konfigurationsdatei "production.ini":
 
+```
 licenses_group_url = [URL der Lizenzdatei]
+```
 
 Falls die Datei auf dem selben System liegt wie CKAN, kann auch eine lokale File-URL angegeben werden, also z.B.
 
+```
 licenses_group_url = file:///home/ckanopen/ckan/lib/default/src/ckan/ckan.json
+```
